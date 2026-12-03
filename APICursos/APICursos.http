@@ -1,0 +1,156 @@
+@host = http://localhost:5135
+
+###
+GET {{host}}/api/Cursos
+Accept: application/json
+
+###
+GET {{host}}/api/Cursos/1
+Accept: application/json
+
+###
+POST {{host}}/api/Cursos
+Content-Type: application/json
+
+{
+  "titulo": "Banco de Dados com SQL",
+  "categoria": "Dados",
+  "instrutor": "Pedro Rocha",
+  "anoPublicacao": 2024,
+  "concluido": false,
+  "cargaHoraria": 25
+}
+
+###
+PUT {{host}}/api/Cursos/3
+Content-Type: application/json
+
+{
+  "titulo": "UX Design para Iniciantes",
+  "categoria": "Design",
+  "instrutor": "Mariana Alves",
+  "anoPublicacao": 2023,
+  "concluido": true,
+  "cargaHoraria": 20
+}
+
+###
+DELETE {{host}}/api/Cursos/4
+
+###
+POST {{host}}/api/Cursos
+Content-Type: application/json
+
+{
+  "titulo": "",
+  "anoPublicacao": 1800
+}
+
+###
+POST {{host}}/api/Cursos
+Content-Type: application/json
+
+{
+  "titulo": "C# do Zero ao Avançado",
+  "categoria": "Programação",
+  "instrutor": "Ana Souza",
+  "anoPublicacao": 2024,
+  "concluido": false,
+  "cargaHoraria": 40
+}
+
+###
+POST {{host}}/api/Cursos
+Content-Type: application/json
+
+{
+  "titulo": "Inteligência Artificial 2050",
+  "categoria": "Dados",
+  "instrutor": "Pedro Rocha",
+  "anoPublicacao": 2035,
+  "concluido": false,
+  "cargaHoraria": 60
+}
+
+###
+POST {{host}}/api/Cursos
+Content-Type: application/json
+
+{
+  "titulo": "Marketing Digital",
+  "categoria": "Marketing",
+  "instrutor": "Juliana Costa",
+  "anoPublicacao": 2023,
+  "concluido": false,
+  "avaliacao": 10,
+  "cargaHoraria": 15
+}
+
+###
+GET {{host}}/api/Aulas
+Accept: application/json
+
+###
+GET {{host}}/api/Cursos/1/aulas
+Accept: application/json
+
+###
+GET {{host}}/api/Aulas/1
+Accept: application/json
+
+###
+POST {{host}}/api/Aulas
+Content-Type: application/json
+
+{
+  "titulo": "LINQ na prática",
+  "duracaoMinutos": 50,
+  "cursoId": 1
+}
+
+###
+PUT {{host}}/api/Aulas/2
+Content-Type: application/json
+
+{
+  "titulo": "Variáveis e tipos",
+  "duracaoMinutos": 50,
+  "cursoId": 1
+}
+
+###
+DELETE {{host}}/api/Aulas/7
+
+###
+GET {{host}}/api/Aulas/8
+Accept: application/json
+
+###
+POST {{host}}/api/Aulas
+Content-Type: application/json
+
+{
+  "titulo": "",
+  "duracaoMinutos": 0,
+  "cursoId": 1
+}
+
+###
+POST {{host}}/api/Aulas
+Content-Type: application/json
+
+{
+  "titulo": "Aula perdida",
+  "duracaoMinutos": 30,
+  "cursoId": 99
+}
+
+###
+POST {{host}}/api/Aulas
+Content-Type: application/json
+
+{
+  "titulo": "Orientação a objetos",
+  "duracaoMinutos": 60,
+  "cursoId": 1
+}
